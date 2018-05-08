@@ -1,0 +1,1 @@
+In relation to Federal Hall, Kensington is around 6.5 miles away, and around 8.5 miles from the Empire State Building. The population (from the 2010 Census) is about 36, 900 people, with the largest racial group being white at 47%, followed by Asian with 25%, African American at 7%, and other races accounting for the remainder. 
